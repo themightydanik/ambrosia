@@ -1335,3 +1335,23 @@ html,body {height:100%;overflow:hidden;}
   #bottom-nav .nav-tab-log {width:46px;height:46px;}
   #bottom-nav .nav-tab .nav-label {font-size:9px;}
 }
+
+
+/* Consistent outlined iconography for the Ambrosia 3 bottom navigation. */
+#bottom-nav .nav-tab .nav-icon {
+  display:grid;place-items:center;width:28px;height:27px;
+  font-size:0;line-height:0;
+}
+#bottom-nav .nav-tab .nav-icon svg {
+  display:block;width:23px;height:23px;overflow:visible;
+  fill:none;stroke:currentColor;stroke-width:1.8;
+  stroke-linecap:round;stroke-linejoin:round;
+}
+#bottom-nav .nav-tab-log {
+  display:grid;place-items:center;
+}
+#bottom-nav .nav-tab-log svg {
+  display:block;width:25px;height:25px;
+  fill:none;stroke:currentColor;stroke-width:2.1;
+  stroke-linecap:round;stroke-linejoin:round;
+}
